@@ -1,0 +1,3 @@
+:HL["/propozice-soltex-next/_next/static/chunks/0qta336mdipn_.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..800&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400..700;1,400..700&display=swap","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"o-nas","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"uKt0fnA0VAgGbzwsMqq4H"}
